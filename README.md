@@ -1,4 +1,4 @@
-# CRUD de Usuários 🚀
+# CRUD de Usuários 
 
 Este é um sistema simples de **CRUD (Create, Read, Update, Delete)** para gerenciamento de usuários, desenvolvido utilizando **HTML**, **CSS** e **JavaScript**.
 
